@@ -1,0 +1,195 @@
+{
+  "_meta": {
+    "description": "Hand-researched open-source architect/construction enrichments for a thin first pass. Match keys are city|category|Building/Structure (exact archive name). Supplemental Tangletown rows use working_id.",
+    "policy": "Open sources only. Cite URLs. Do not invent. Prefer city landmarks, NRHP/HABS, MNHS/MNopedia, HCL digital, Minneapolis Historical, Wikimedia.",
+    "pass": "2026-11-29 thin slice: Tangletown priority + cross-category sample + blank Architect fills where sources were quick."
+  },
+  "by_archive_key": {
+    "Minneapolis|Industrial|Washburn A Mill (second) (later Mill City Museum)": {
+      "Architect (enriched)": "William de la Barre (engineer/designer of rebuilt mill; mill machinery & dust systems); stone mason George McMullen; built by Washburn, Crosby Co. workers (HABS). Mill City Museum adaptive reuse: Thomas Meyer / Meyer, Scherer & Rockcastle (MSR).",
+      "Construction records": "Original 1874 mill destroyed by flour-dust explosion 2 May 1878. Rebuilt 1879–1880 as automatic all-roller mill; HABS MN-69-A documents masonry/timber construction and later 1928 fire rebuild permits (Pike & Cook Co.; permit nos. cited in HABS). Complex later Mill City Museum (opened 2003).",
+      "Construction record URLs": "https://www.mnhs.org/millcity/learn/history/building | https://www.mnhs.org/millcity/learn/architecture-and-art | https://tile.loc.gov/storage-services/master/pnp/habshaer/mn/mn0100/mn0161/data/mn0161data.pdf | https://npgallery.nps.gov/NRHP/GetAsset/NRHP/83004388_text",
+      "Record source notes": "MNHS Mill City Museum building history + architecture pages; HABS written historical data (architect listed Unknown; builder/stone mason named); NRHP nomination for Washburn A Mill Complex. HABS conflicts with some secondary sources that attribute design to de la Barre — recorded as needs-review nuance under Enrichment status=found (engineer/designer well attested at MNHS).",
+      "Enrichment status": "found"
+    },
+    "Minneapolis|Industrial|Washburn A Mill (first)": {
+      "Architect (enriched)": "",
+      "Construction records": "Built for C.C. Washburn 1873–1874 at St. Anthony Falls west-side mill district; six-and-a-half-story limestone mill. Destroyed by flour-dust explosion and fire 2 May 1878 (18 deaths; leveled adjacent mills).",
+      "Construction record URLs": "https://www.fromsitetostory.org/sources/papers/mnarch48/48inv-wm.asp | https://www.mnhs.org/millcity/learn/history/building | https://www.generalmills.com/news-and-stories/stories/the-explosion-that-changed-milling",
+      "Record source notes": "MNHS riverfront archaeology inventory (WM site notes) and Mill City Museum history; General Mills historical summary. No named architect found in open sources consulted this pass.",
+      "Enrichment status": "partial"
+    },
+    "Minneapolis|Industrial|Washburn C Mill": {
+      "Architect (enriched)": "",
+      "Construction records": "Washburn, Crosby & Co. built C Mill 1878–1879 immediately after A Mill explosion as experimental automatic all-roller gradual-reduction mill (six-story stone). Entire C complex demolished 1960.",
+      "Construction record URLs": "https://www.fromsitetostory.org/sources/papers/mnarch48/48inv-wm.asp | https://npgallery.nps.gov/NRHP/GetAsset/NRHP/83004388_text",
+      "Record source notes": "MN riverfront archaeology inventory WM-38; NRHP Washburn A Mill Complex nomination recounts C Mill experimental role. Architect not named in sources consulted.",
+      "Enrichment status": "partial"
+    },
+    "Minneapolis|Bridges|Hennepin Avenue Suspension Bridge (first)": {
+      "Architect (enriched)": "Thomas M. Griffith (engineer/designer; also spelled Griffiths in some period accounts)",
+      "Construction records": "Mississippi Bridge Company charter 1852; construction began 5 May 1854; opened 23 Jan 1855 as first bridge spanning the Mississippi River; cost about $36,000. Timber towers, wire cables; damaged by windstorm 25 Mar 1855 and repaired; replaced after second suspension bridge opened 1877.",
+      "Construction record URLs": "https://www.mnhs.org/mnopedia/search/index/structure/father-louis-hennepin-suspension-bridge | https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500280_text | https://edocs-public.dot.state.mn.us/edocs_public/DMResultSet/download?docId=21307958",
+      "Record source notes": "MNopedia Father Louis Hennepin Suspension Bridge; NPS Minnesota historic bridges MPDF; MnDOT bridges history PDF. Confirms/extends archive Architect/Builder value.",
+      "Enrichment status": "found"
+    },
+    "Minneapolis|Public-Govermental|Industrial Exposition Building (later International Stock Food Co.)": {
+      "Architect (enriched)": "Isaac Hodgson & Son (selected over competing designs including Leroy Buffington)",
+      "Construction records": "Industrial Exposition Association incorporated Jan 1886 on former Winslow Hotel site; cornerstone ceremony May 1886 (crowd >5,000); completed in time for first exposition opening 23 Aug 1886. Three-story main hall with ~240 ft corner tower (tallest in Minneapolis then). Later uses included International Stock Food Co.; main building razed 1940 (Coca-Cola bottling), tower briefly retained.",
+      "Construction record URLs": "https://www.mnhs.org/mnopedia/search/index/structure/industrial-exposition-building-minneapolis | https://minneapolishistorical.org/items/show/91 | https://en.wikipedia.org/wiki/Industrial_Exposition_Building",
+      "Record source notes": "MNopedia Industrial Exposition Building; Minneapolis Historical Exposition Hall item; Wikipedia summary cross-checked. Confirms archive Architect/Builder.",
+      "Enrichment status": "found"
+    },
+    "Minneapolis|Parks-Public Spaces|Gateway Park & Pavilion": {
+      "Architect (enriched)": "Hewitt & Brown (pavilion); Theodore Wirth (park planning context)",
+      "Construction records": "Park land dedicated 1908; buildings cleared ~1913; pavilion plans in Hewitt & Brown papers dated 1913 (UMN archives). Formal dedication 15 Aug 1915 with Phelps fountain. Pavilion housed comfort station/tourist bureau; demolished 1953 during Gateway clearance. Flagpole survives; fountain relocated to Lyndale Park Rose Garden area.",
+      "Construction record URLs": "https://www.minneapolisparks.org/parks-destinations/parks-lakes/gateway_park/ | https://archives.lib.umn.edu/repositories/8/resources/5797 | https://www.thedmna.org/historic-signage/gateway-district/",
+      "Record source notes": "Minneapolis Park & Recreation Board Gateway Park history; UMN Hewitt and Brown papers finding aid (Gateway Park Pavilion plans); DMNA Gateway District signage essay. Confirms archive pavilion attribution.",
+      "Enrichment status": "found"
+    },
+    "Minneapolis|Natural Features|Chute's Cave": {
+      "Architect (enriched)": "n/a (natural + anthropogenic cave/tunnel; associated with S.H. Chute / St. Anthony Falls Water Power Co.)",
+      "Construction records": "Samuel H. Chute began Main Street SE tailrace tunnel mid-1860s; workers encountered large St. Peter Sandstone cave and project was abandoned. Later show-cave boat tours (e.g. 1870s ads via Chalybeate Springs / Pettingill). Sealed during Phoenix/Pillsbury tailrace work; Main Street collapse 23 Dec 1880 attributed to leakage enlarging cave.",
+      "Construction record URLs": "https://www.fromsitetostory.org/sources/papers/mnarch48/48inv-em.asp | https://drgregbrick.com/chutes-cave-pillsbury-tunnels-minneapolis/",
+      "Record source notes": "MNHS riverfront archaeology inventory EM-11/EM-12; Greg Brick transcription of 1876 Pioneer-Press and Tribune advertisement. Not an architected building — enrichment captures construction/excavation agents.",
+      "Enrichment status": "partial"
+    },
+    "Minneapolis|Churches|Plymouth Congregational Church (first)": {
+      "Architect (enriched)": "",
+      "Construction records": "Congregation organized 1857; first building at 4th & Nicollet dedicated 22 Dec 1857 (church FAQ) / 1858 (some secondary sources). Destroyed by fire night of 3–4 Apr 1860 amid temperance controversy. Rebuilt on same site 1863; later moved to larger buildings (1875 at 8th & Nicollet by Russell Sturgis; current 1900 Nicollet Ave campus 1909).",
+      "Construction record URLs": "https://www.plymouth.org/faqs | https://housesofworship.umn.edu/research-items/plymouth-congregational-church-minneapolis | https://archives.hclib.org/resources/collection_on_plymouth_congregational_church",
+      "Record source notes": "Plymouth Congregational Church FAQ; UMN Houses of Worship; HCL ArchivesSpace collection history. Architect for first building not identified in open sources this pass.",
+      "Enrichment status": "partial"
+    },
+    "Minneapolis|Churches|First Baptist Church (first)": {
+      "Architect (enriched)": "",
+      "Construction records": "First dedicated building on land donated by H.T. Welles at Nicollet & 3rd St., erected mid/late 1850s; storm damage 1864 led to abandonment by 1865. Congregation moved to 5th & Hennepin (second building), then to extant Kasota limestone church at 10th & Harmon by Kees & Fisk (dedicated mid-1880s).",
+      "Construction record URLs": "https://www.thedmna.org/historic-signage/first-baptist-church/ | https://housesofworship.umn.edu/research-items/first-baptist-church-minneapolis",
+      "Record source notes": "DMNA historic signage (cites HCL / Minneapolis Journal for later building); UMN Houses of Worship. Architect for first (Nicollet) building not found — blank Architect/Builder remains empty; later Kees & Fisk noted for context only.",
+      "Enrichment status": "partial"
+    },
+    "Minneapolis|Churches|St. John's English Evangelical Lutheran Church (later Albinson Mortuary)": {
+      "Architect (enriched)": "",
+      "Construction records": "Archive row is the Chicago Avenue building later used as Albinson Mortuary. Pipe-organ history for St. John's ELCA (Tangletown, 4842 Nicollet) records earlier sites at 5th & Chicago and 17th & Chicago before the 1927 Nicollet Avenue building — likely same congregation lineage; confirm before merging rows.",
+      "Construction record URLs": "https://www.pipeorganlist.org/OrganList/data_mn/MN-MplsStJohnLutheranHall.html | https://dp.la/item/44baee313db021034816e9d3faffaab1 | https://genealogytrails.com/minn/hennepin/churches_list.html",
+      "Record source notes": "Organ Historical Society notes via pipeorganlist; DPLA/HCL WPA photo of Tangletown St. John's (1936); 1942 Guide to Church Vital Statistics lists St. John's Lutheran, Washburn Park, 10 W. 49th St., records from 1883. Enrichment status needs-review for identity link to Tangletown working-new row.",
+      "Enrichment status": "needs-review"
+    },
+    "St. Paul|Public-Governmental|State Capitol (first)": {
+      "Architect (enriched)": "N. C. Prentiss (original); Abraham M. Radcliffe (1870s expansions / Italianate restyling)",
+      "Construction records": "Commission of Public Buildings 1851; contractor Joseph Daniels (~$17,000 initial contract); completed 1853 (total ~$31–32k with later federal aid). Legislature occupied Jan 1854. Gas lighting 1867; steam heat/plumbing early 1870s; Exchange Street wing 1873 and Wabasha wing 1878 under Radcliffe. Destroyed by fire 1 Mar 1881 during legislative session.",
+      "Construction record URLs": "https://www.mnhs.org/mnopedia/search/index/structure/minnesotas-first-state-capitol | https://www.lrl.mn.gov/mngov/capitols | https://www.mnhs.org/mnopedia/search/index/event/state-capitol-fire-1881",
+      "Record source notes": "MNopedia first capitol + 1881 fire; Minnesota Legislative Reference Library Capitols page. Confirms archive Architect/Builder attributions.",
+      "Enrichment status": "found"
+    },
+    "St. Paul|Public-Governmental|State Capitol (second)": {
+      "Architect (enriched)": "Leroy S. Buffington",
+      "Construction records": "Temporary/replacement capitol after 1881 fire, on same block as first capitol (Wabasha between 10th & Exchange). Served until Cass Gilbert's third capitol opened 1905. Archive already lists Buffington; open LRL/MNopedia capitol timeline corroborates sequence.",
+      "Construction record URLs": "https://www.lrl.mn.gov/mngov/capitols | https://www.mnhs.org/capitol/learn/building",
+      "Record source notes": "Legislative Reference Library Capitols overview; MNHS current Capitol building history (context for succession). Thin corroboration pass — more construction detail available in Board of State Capitol Commissioners records at MNHS for the third building.",
+      "Enrichment status": "partial"
+    }
+  },
+  "supplemental_rows": [
+    {
+      "working_id": "working-new-tangletown-washburn-water-tower",
+      "city": "Minneapolis",
+      "category": "Public-Govermental",
+      "archive_row_index": "",
+      "provenance": "working-new",
+      "Building/Structure": "Washburn Park Water Tower",
+      "Address": "401 Prospect Avenue (Tangletown / Washburn Park)",
+      "Dates": "1931–1932 (current tower); earlier private tower 1893",
+      "Architect/Builder": "",
+      "Style/Description": "Medieval Revival / Art Deco concrete water tower; eight Guardians of Health figures and eagles; ~110 ft; 1.35M gallon capacity",
+      "Info/Image Sources": "City of Minneapolis landmark page; Minneapolis Historical; NRHP 83003663",
+      "Notes": "Not present in Millett Minneapolis LTC archive. Prototype Tangletown pin. Original 1893 tower served Washburn Memorial Orphan Asylum; city-connected 1915; replaced 1931–32.",
+      "Image Date": "",
+      "Architect (enriched)": "Harry Wild Jones (architect); William S. Hewitt/Hewett (engineer, prestressed concrete 'Hewitt System'); John K. Daniels (sculptor)",
+      "Construction records": "Commissioned 1931 during Depression as Jones's late work and local employment project. Hewitt prestressed concrete tank: poured inner shell, adjustable steel bands, outer concrete. Daniels sculptures molded in clay then plaster piece molds (~$1,800). NRHP listed 6 Oct 1983; Minneapolis landmark 1980. Seasonal pressure service continues.",
+      "Construction record URLs": "https://www.minneapolismn.gov/resident-services/property-housing/preservation/landmarks-districts/landmarks/washburn-park-water-tower/ | https://minneapolishistorical.org/items/show/178 | https://npgallery.nps.gov/NRHP/GetAsset/NRHP/83003663_text | https://en.wikipedia.org/wiki/Washburn_Park_Water_Tower",
+      "Record source notes": "City of Minneapolis landmark profile; Minneapolis Historical essay (Sapper 2019); NRHP nomination text; Wikipedia cross-check. Contractor listed Unknown on city page.",
+      "Enrichment status": "found"
+    },
+    {
+      "working_id": "working-new-tangletown-washburn-orphan-asylum",
+      "city": "Minneapolis",
+      "category": "Institutional",
+      "archive_row_index": "",
+      "provenance": "working-new",
+      "Building/Structure": "Washburn Memorial Orphan Asylum",
+      "Address": "50th Street & Nicollet Avenue (Washburn Park / Tangletown); later Justice Page Middle School site (1 W. 49th St. area)",
+      "Dates": "Opened 1886 – closed 1929 (demolished; Ramsey Junior High / Justice Page built on site)",
+      "Architect/Builder": "",
+      "Style/Description": "Queen Anne orphanage campus funded by Cadwallader C. Washburn bequest ($375,000)",
+      "Info/Image Sources": "Minneapolis Historical; MNHS asylum records finding aid; HCL MPS aerial 1929",
+      "Notes": "Not in Millett LTC. Site lore links to Washburn High / Justice Page prototype corridor. Succeeded by Washburn Home foster agency then Washburn Center for Children.",
+      "Image Date": "",
+      "Architect (enriched)": "E. Townsend Mix (Milwaukee; also Metropolitan Building, Minneapolis)",
+      "Construction records": "Board of Trustees organized 1883; building erected at 50th & Nicollet outside then city limits (Richfield). Opened 16 Nov 1886 with nine children; peak ~122 in 1895. Closed 1929 amid shift to foster care; site sold to City of Minneapolis for school use.",
+      "Construction record URLs": "https://minneapolishistorical.org/items/show/177 | https://www2.mnhs.org/library/findaids/00647.xml | https://digitalcollections.hclib.org/digital/collection/p17208coll14/id/2023/ | https://washburn.org/wp-content/uploads/2023/04/detailed-agency-history-2017.pdf",
+      "Record source notes": "Minneapolis Historical orphanage essay (O'Brien 2019) names Mix; MNHS finding aid 00647; HCL 1929 aerial showing orphanage beside Washburn High excavation; Washburn Center agency history PDF (construction architect not repeated there).",
+      "Enrichment status": "found"
+    },
+    {
+      "working_id": "working-new-tangletown-washburn-high",
+      "city": "Minneapolis",
+      "category": "Schools-Colleges",
+      "archive_row_index": "",
+      "provenance": "working-new",
+      "Building/Structure": "Washburn High School",
+      "Address": "201 West 49th Street (Tangletown)",
+      "Dates": "Construction began 1924; opened 8 Sep 1925; official ceremonies 21 May 1926; additions 1967",
+      "Architect/Builder": "",
+      "Style/Description": "Brick/tile/steel T-plan school (~380 ft longest wing); built for ~1,500 students",
+      "Info/Image Sources": "Washburn High School history page; Wikipedia; HCL MPS collection",
+      "Notes": "Not in Millett LTC. Built on unused orphanage/Washburn Park land purchased by Minneapolis Board of Education 1924. Initially also served junior high until Ramsey (Justice Page) opened.",
+      "Image Date": "",
+      "Architect (enriched)": "",
+      "Construction records": "Board of Education acquired unused Washburn Park / orphanage-adjacent land 1924. Opened with grades 7–10 (1,031 students); senior grades added as cohort advanced; first graduating class 1928. 1960s overcrowding led to 1967 gym/band/industrial/business additions.",
+      "Construction record URLs": "https://washburn.mpschools.org/about/history | https://en.wikipedia.org/wiki/Washburn_High_School | https://digitalcollections.hclib.org/digital/collection/p17208coll14/id/2023/",
+      "Record source notes": "Official Washburn High history; Wikipedia; HCL aerial. Architect of 1924–25 building not identified in open sources this pass — Enrichment status partial.",
+      "Enrichment status": "partial"
+    },
+    {
+      "working_id": "working-new-tangletown-justice-page",
+      "city": "Minneapolis",
+      "category": "Schools-Colleges",
+      "archive_row_index": "",
+      "provenance": "working-new",
+      "Building/Structure": "Justice Page Middle School (formerly Ramsey Junior High School)",
+      "Address": "1 West 49th Street (former Washburn Memorial Orphan Asylum site)",
+      "Dates": "Orphanage demolished 1929; Ramsey Junior High opened ~1931 (sources vary 1929–1931); later renamed Justice Page",
+      "Architect/Builder": "",
+      "Style/Description": "Public middle school on former orphan asylum grounds",
+      "Info/Image Sources": "Minneapolis Historical orphanage essay; Washburn High history; HCL 1929 aerial",
+      "Notes": "Not in Millett LTC. Prototype Tangletown site; then/now link to orphan asylum.",
+      "Image Date": "",
+      "Architect (enriched)": "",
+      "Construction records": "After orphanage closed 1929, site sold to City of Minneapolis; Ramsey Junior High built on the orphanage grounds (Washburn High history; Minneapolis Historical). Exact architect/permit packet not located in open web sources this pass — next pass should check HCL Minneapolis Building Permit Index Cards and Historic Property Permits Dashboard.",
+      "Construction record URLs": "https://minneapolishistorical.org/items/show/177 | https://washburn.mpschools.org/about/history | https://digitalcollections.hclib.org/digital/collection/PermitCards",
+      "Record source notes": "Site succession documented; architect not-found for this pass. Permit card collection linked for follow-up.",
+      "Enrichment status": "not-found"
+    },
+    {
+      "working_id": "working-new-tangletown-st-johns-lutheran",
+      "city": "Minneapolis",
+      "category": "Churches",
+      "archive_row_index": "",
+      "provenance": "working-new",
+      "Building/Structure": "St. John's Lutheran Church (Tangletown / Washburn Park)",
+      "Address": "4842 Nicollet Avenue (also historically associated with 10 W. 49th St. in 1942 vital-records guide)",
+      "Dates": "Congregation from 1883; present building completed 1927 (Hall organ installed that year)",
+      "Architect/Builder": "",
+      "Style/Description": "Gothic Revival church; Tangletown landmark near Washburn schools",
+      "Info/Image Sources": "Church site; DPLA/HCL WPA photo 1936; pipe organ list; genealogytrails 1942 guide",
+      "Notes": "Not in Millett LTC as Tangletown address. Possible lineage to archive Chicago Ave St. John's English Evangelical Lutheran row — needs-review. Soft tunnel lore remains unverified.",
+      "Image Date": "",
+      "Architect (enriched)": "",
+      "Construction records": "Present building completed 1927 with Hall Organ Co. instrument ($8,300) per Organ Historical Society notes. Congregation historically listed as St. John's Lutheran Church, Washburn Park. Architect of 1927 building not identified in open sources this pass.",
+      "Construction record URLs": "https://www.stjohnsmpls.org/about | https://www.pipeorganlist.org/OrganList/data_mn/MN-MplsStJohnLutheranHall.html | https://dp.la/item/44baee313db021034816e9d3faffaab1 | https://genealogytrails.com/minn/hennepin/churches_list.html",
+      "Record source notes": "Church about page (location); organ list (1927 building completion); DPLA WPA image; 1942 church vital statistics listing. Architect search: not-found.",
+      "Enrichment status": "partial"
+    }
+  ]
+}
