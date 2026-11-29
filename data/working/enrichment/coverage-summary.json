@@ -1,0 +1,24 @@
+{
+  "total_rows": 1944,
+  "minneapolis_rows": 1119,
+  "st_paul_rows": 825,
+  "archive_rows_matched_this_pass": 12,
+  "supplemental_rows_added_or_refreshed": 5,
+  "supplemental_rows_newly_appended": 5,
+  "enrichment_status_counts": {
+    "not-researched": 1927,
+    "found": 7,
+    "partial": 8,
+    "needs-review": 1,
+    "not-found": 1
+  },
+  "researched_rows": 17,
+  "researched_pct_of_total": 0.87,
+  "millett_blank_architect_builder_count": 1399,
+  "millett_blank_architect_with_enriched_name": 2,
+  "pass_notes": {
+    "description": "Hand-researched open-source architect/construction enrichments for a thin first pass. Match keys are city|category|Building/Structure (exact archive name). Supplemental Tangletown rows use working_id.",
+    "policy": "Open sources only. Cite URLs. Do not invent. Prefer city landmarks, NRHP/HABS, MNHS/MNopedia, HCL digital, Minneapolis Historical, Wikimedia.",
+    "pass": "2026-11-29 thin slice: Tangletown priority + cross-category sample + blank Architect fills where sources were quick."
+  }
+}
